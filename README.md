@@ -19,10 +19,12 @@ My academic focus lies at the intersection of Linear Algebra, Differential Equat
 
 I am dedicated to building strong analytical and problem-solving foundations for engineering students and fostering engaging, value-driven classroom environments.
 
-* **Higher Education Faculty:** Serving as Assistant Professor (FRA) in Mathematics at Saintgits College of Engineering (2 years), teaching core engineering mathematics courses.
+* **Higher Education Faculty:** Serving as Assistant Professor in Mathematics Department at Saintgits College of Engineering (2 years), teaching core engineering mathematics courses.
 * **Prior Teaching Experience:** Served as a Higher Secondary School Teacher (HSST) in Mathematics at Don Bosco Higher Secondary School (2019–2023) and St. Mary's Central School (2016–2017) in Kottayam.
 * **Continuous Professional Development:** Completed a 5-Day Faculty Development Programme (FDP) on *Exploring AI Applications through MATLAB: From Image Processing to Generative AI*.
-
+* **NPTEL-AICTE Faculty Development Programmes (FDPs):**
+  * *Matrix Analysis with Applications* (IIT Roorkee, Jul–Sep 2026, 8 weeks) — Consolidated score of **81% (Elite)**.
+  * *Introduction to Abstract and Linear Algebra* (IIT Madras, Jul–Sep 2025, 8 weeks) — Consolidated score of **88% (Elite + Silver)**.
 ---
 
 ### 🏆 Key Achievements & Academic Milestones
